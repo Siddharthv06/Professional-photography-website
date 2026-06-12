@@ -1,0 +1,52 @@
+.card-swap-container {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  transform: translate(5%, 20%);
+  transform-origin: bottom right;
+
+  perspective: 900px;
+  overflow: visible;
+}
+
+.card {
+  color: #fff;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border-radius: 35px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: linear-gradient(
+    135deg,
+    rgba(14, 10, 10, 0.15) 0%,
+    rgba(30, 20, 20, 0.08) 25%,
+    rgba(255, 255, 255, 0.03) 50%,
+    rgba(10, 9, 9, 0.08) 75%,
+    rgba(29, 23, 23, 0.15) 100%
+  );
+  backdrop-filter: blur(25px) saturate(200%);
+
+  transform-style: preserve-3d;
+  will-change: transform;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.card a,
+.card a:visited,
+.card a:active,
+.card a:hover,
+.card a:focus {
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .card-swap-container {
+    transform: scale(0.75) translate(25%, 25%);
+  }
+}
+
+@media (max-width: 480px) {
+  .card-swap-container {
+    transform: scale(0.55) translate(25%, 25%);
+  }
+}
