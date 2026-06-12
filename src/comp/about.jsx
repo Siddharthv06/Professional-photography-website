@@ -1,6 +1,6 @@
 import React from 'react'
 import TiltedCard from './TiltedCard';
-import "./About.css"; // Optional: for custom styles
+import "./about.css"; // Optional: for custom styles
 
 const About = () => {
     return (
